@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+        <title>Virtual Valentine's Day Card</title>
+
+        <!-- Style CSS -->
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1 class="valentine">Hi, This is my virtual Valentine's e-letter for you! 💝</h1>
+            
+            <div class="envelope-wrapper">
+                <div id="envelope" class="close">
+                    <div class="front flap"></div>
+                    <div class="front pocket"></div>
+                    <div class="letter">
+                        <p class="words line1">Hey youu,</p>
+                        <p class="words line2">Will you be my Valentine?</p>
+                        <p class="words line3">Love,</p>
+                        <p class="words line4">Diddie 💕</p>
+                    </div>
+                    <div class="hearts">
+                        <div class="heart a1"></div>
+                        <div class="heart a2"></div>
+                        <div class="heart a3"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Thank You Message (Hidden by default) -->
+            <div id="thankYouMessage" class="thank-you-message hidden">
+                <div class="thank-you-content">
+                    <h2>✨ Thank You! ✨</h2>
+                    <p>Thank you so much for accepting to be my Valentine! 💖</p>
+                    <p>You just made me the happiest person ever!</p>
+                    <button id="closeThankYou" class="btn-close">Close</button>
+                </div>
+            </div>
+
+            <!-- Buttons Section -->
+            <div class="buttons-section">
+                <button id="open" class="btn btn-primary">
+                    <span class="btn-text">Open</span>
+                    <span class="btn-icon">💌</span>
+                </button>
+                <button id="reset" class="btn btn-secondary">
+                    <span class="btn-text">Close</span>
+                    <span class="btn-icon">📮</span>
+                </button>
+                <button id="accept" class="btn btn-accept">
+                    <span class="btn-text">Accept ❤️</span>
+                    <span class="btn-sparkle"></span>
+                </button>
+            </div>
+
+            <!-- Click Counter -->
+            <div class="click-counter">
+                <p id="counterText">You are visitor #<span id="visitCount">1</span></p>
+                <p class="counter-note">(This counter updates when hosted online)</p>
+            </div>
+        </div>
+
+        <!-- Cursor-following hearts container -->
+        <div id="heartContainer" class="heart-container"></div>
+
+        <!-- Script JS -->
+        <script src="./script.js"></script>
+    </body>
+</html>

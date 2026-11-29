@@ -4,24 +4,24 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
-        <title>Virtual Valentine's Day Card</title>
+        <title>A Valentine's Gift for You</title>
 
         <!-- Style CSS -->
         <link rel="stylesheet" href="./style.css">
     </head>
     <body>
         <div class="container">
-            <h1 class="valentine">Hi, This is my virtual Valentine's e-letter for you! 💝</h1>
+            <h1 class="valentine">A little Valentine's gift for my favorite girl 💝</h1>
             
             <div class="envelope-wrapper">
                 <div id="envelope" class="close">
                     <div class="front flap"></div>
                     <div class="front pocket"></div>
                     <div class="letter">
-                        <p class="words line1">Hey youu,</p>
-                        <p class="words line2">Will you be my Valentine?</p>
-                        <p class="words line3">Love,</p>
-                        <p class="words line4">Diddie 💕</p>
+                        <p class="words line1">For my favorite girl,</p>
+                        <p class="words line2">I made this little note just for you. You make every day brighter, and I feel so lucky to have you in my life.</p>
+                        <p class="words line3">Will you be my Valentine?</p>
+                        <p class="words line4">All my love,<br>Diddie 💕</p>
                     </div>
                     <div class="hearts">
                         <div class="heart a1"></div>
@@ -34,9 +34,9 @@
             <!-- Thank You Message (Hidden by default) -->
             <div id="thankYouMessage" class="thank-you-message hidden">
                 <div class="thank-you-content">
-                    <h2>✨ Thank You! ✨</h2>
-                    <p>Thank you so much for accepting to be my Valentine! 💖</p>
-                    <p>You just made me the happiest person ever!</p>
+                    <h2>You said yes! 💖</h2>
+                    <p>Thank you for being my Valentine!</p>
+                    <p>You just made me so happy. I can't wait to celebrate with you!</p>
                     <button id="closeThankYou" class="btn-close">Close</button>
                 </div>
             </div>
@@ -44,7 +44,7 @@
             <!-- Buttons Section -->
             <div class="buttons-section">
                 <button id="open" class="btn btn-primary">
-                    <span class="btn-text">Open</span>
+                    <span class="btn-text">Open your gift</span>
                     <span class="btn-icon">💌</span>
                 </button>
                 <button id="reset" class="btn btn-secondary">
@@ -52,16 +52,11 @@
                     <span class="btn-icon">📮</span>
                 </button>
                 <button id="accept" class="btn btn-accept">
-                    <span class="btn-text">Accept ❤️</span>
+                    <span class="btn-text">Say yes 💖</span>
                     <span class="btn-sparkle"></span>
                 </button>
             </div>
 
-            <!-- Click Counter -->
-            <div class="click-counter">
-                <p id="counterText">You are visitor #<span id="visitCount">1</span></p>
-                <p class="counter-note">(This counter updates when hosted online)</p>
-            </div>
         </div>
 
         <!-- Cursor-following hearts container -->

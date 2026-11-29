@@ -6,9 +6,6 @@ $(document).ready(function() {
     var thankYouMessage = $("#thankYouMessage");
     var closeThankYouBtn = $("#closeThankYou");
 
-    // Initialize visit counter
-    initializeCounter();
-
     // Event listeners
     envelope.click(function() {
         open();
@@ -26,7 +23,6 @@ $(document).ready(function() {
 
     btn_accept.click(function() {
         $(this).addClass("clicked");
-        incrementCounter();
         showThankYouMessage();
         triggerCelebration();
     });
@@ -60,25 +56,6 @@ $(document).ready(function() {
         setTimeout(function() {
             thankYouMessage.addClass("show");
         }, 10);
-    }
-
-    // Counter functions
-    function initializeCounter() {
-        let visitCount = localStorage.getItem('valentineVisitCount');
-        if (!visitCount) {
-            visitCount = 1;
-        } else {
-            visitCount = parseInt(visitCount) + 1;
-        }
-        localStorage.setItem('valentineVisitCount', visitCount);
-        $("#visitCount").text(visitCount);
-    }
-
-    function incrementCounter() {
-        let visitCount = parseInt(localStorage.getItem('valentineVisitCount')) || 1;
-        visitCount++;
-        localStorage.setItem('valentineVisitCount', visitCount);
-        $("#visitCount").text(visitCount);
     }
 
     // Cursor-following hearts animation
